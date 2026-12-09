@@ -1,0 +1,22 @@
+PROJECT SUMMARY - Water Quality Prediction and Analysis using AI & ML
+VOIS AICTE Batch 2 (2026-2027)
+======================================================================
+Dataset: water_potability.csv - 3276 rows, 10 columns
+Missing values: {'ph': 491, 'Sulfate': 781, 'Trihalomethanes': 162}
+Duplicates: 0
+Class counts (0/1): {0: 1998, 1: 1278}
+Train/Test split: 2620 / 656 (stratified, random_state=42)
+
+TEST-SET RESULTS (all values from actual execution):
+                     Accuracy  Precision  Recall  F1-score  CV F1 (train)
+Model                                                                    
+Logistic Regression    0.5305     0.4217  0.5469    0.4762         0.4179
+Decision Tree          0.6082     0.4975  0.3945    0.4401         0.5027
+Random Forest          0.6509     0.5616  0.4805    0.5179         0.5473
+Baseline accuracy (always non-potable): 0.6098
+
+Best model: Random Forest  (F1=0.5179, Precision=0.5616, Recall=0.4805, Accuracy=0.6509)
+Saved model: models/best_water_quality_model.pkl (joblib; full pipeline)
+
+LIMITATIONS: weak feature-label relationship, small single-source dataset, unverified labels,
+imputed missing values. Predictions are NOT a substitute for certified laboratory water testing.
